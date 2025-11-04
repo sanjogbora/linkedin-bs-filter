@@ -1,0 +1,133 @@
+/* LinkedIn BS Filter Styles */
+
+.bs-filter-summary {
+  margin: 12px 0;
+  font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.bs-filter-loading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px;
+  background: #f3f6f8;
+  border-radius: 8px;
+  color: #666;
+  font-size: 14px;
+}
+
+.bs-filter-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #e0e0e0;
+  border-top-color: #0a66c2;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.bs-filter-content {
+  background: transparent;
+  padding: 12px 16px;
+  color: inherit;
+}
+
+.bs-filter-badge {
+  display: inline-block;
+  background: #e7f3ff;
+  color: #0a66c2;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin-bottom: 8px;
+}
+
+.bs-filter-text {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.bs-filter-text a {
+  color: #0a66c2;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.bs-filter-text a:hover {
+  text-decoration: underline;
+  color: #004182;
+}
+
+.bs-filter-text ul {
+  margin: 0;
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.bs-filter-text li {
+  margin: 4px 0;
+  line-height: 1.6;
+}
+
+.bs-filter-text p {
+  margin: 8px 0;
+}
+
+.bs-filter-toggle {
+  background: transparent;
+  border: none;
+  color: #0a66c2;
+  padding: 4px 0;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.bs-filter-toggle:hover {
+  text-decoration: underline;
+  color: #004182;
+}
+
+.bs-filter-error {
+  padding: 12px 16px;
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 8px;
+  color: #856404;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.bs-filter-retry {
+  background: #ffc107;
+  border: none;
+  color: #000;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 8px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.bs-filter-retry:hover {
+  background: #ffca2c;
+}
+
+/* Special styling for refresh-required errors */
+.bs-filter-error:has(.bs-filter-retry) {
+  background: #e3f2fd;
+  border-color: #2196f3;
+  color: #1565c0;
+}

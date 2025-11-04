@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - LinkedIn BS Filter</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 40px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            color: #0a66c2;
+        }
+        
+        .last-updated {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            font-size: 24px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        ul {
+            margin-bottom: 15px;
+            padding-left: 25px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+        
+        .highlight {
+            background: #e7f3ff;
+            padding: 20px;
+            border-radius: 6px;
+            border-left: 4px solid #0a66c2;
+            margin: 20px 0;
+        }
+        
+        .highlight strong {
+            color: #0a66c2;
+        }
+        
+        a {
+            color: #0a66c2;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last Updated: November 4, 2024</p>
+            
+            <div class="highlight">
+                <strong>TL;DR:</strong> We don't collect, store, or transmit any of your personal data. Your API key stays in your browser. LinkedIn posts are sent to Google's Gemini API for summarization only.
+            </div>
+            
+            <div class="section">
+                <h2>Overview</h2>
+                <p>LinkedIn BS Filter ("the Extension") is a browser extension that uses AI to summarize LinkedIn posts. This privacy policy explains how we handle your data.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Data Collection</h2>
+                <p>We are committed to protecting your privacy. Here's what we do and don't collect:</p>
+                
+                <h3 style="font-size: 18px; margin-top: 20px; margin-bottom: 10px;">What We DON'T Collect:</h3>
+                <ul>
+                    <li>❌ Personal information (name, email, etc.)</li>
+                    <li>❌ Browsing history</li>
+                    <li>❌ LinkedIn account credentials</li>
+                    <li>❌ User analytics or tracking data</li>
+                    <li>❌ Cookies</li>
+                    <li>❌ Any data sent to our servers (we don't have servers!)</li>
+                </ul>
+                
+                <h3 style="font-size: 18px; margin-top: 20px; margin-bottom: 10px;">What We DO Store Locally:</h3>
+                <ul>
+                    <li>✅ Your Google Gemini API key (stored in your browser's local storage only)</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>How Your Data is Used</h2>
+                
+                <h3 style="font-size: 18px; margin-top: 20px; margin-bottom: 10px;">API Key Storage:</h3>
+                <p>Your Gemini API key is stored locally in your browser using Chrome's <code>chrome.storage.sync</code> API. This means:</p>
+                <ul>
+                    <li>It stays on your device</li>
+                    <li>It syncs across your Chrome browsers if you're signed in</li>
+                    <li>We never have access to it</li>
+                    <li>You can delete it anytime from the extension popup</li>
+                </ul>
+                
+                <h3 style="font-size: 18px; margin-top: 20px; margin-bottom: 10px;">LinkedIn Post Content:</h3>
+                <p>When you view a LinkedIn post:</p>
+                <ul>
+                    <li>The extension reads the post text from the page</li>
+                    <li>Sends it directly to Google's Gemini API (using YOUR API key)</li>
+                    <li>Receives the AI-generated summary</li>
+                    <li>Displays it on your screen</li>
+                </ul>
+                <p><strong>Important:</strong> Post content goes directly from your browser to Google's servers. We never see, store, or log this data.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Third-Party Services</h2>
+                
+                <h3 style="font-size: 18px; margin-top: 20px; margin-bottom: 10px;">Google Gemini API:</h3>
+                <p>This extension uses Google's Gemini API to generate summaries. When you use the extension:</p>
+                <ul>
+                    <li>LinkedIn post content is sent to Google's servers</li>
+                    <li>Google processes it according to their privacy policy</li>
+                    <li>Google may use this data as described in their terms of service</li>
+                </ul>
+                <p>Please review Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+                <p>Google Gemini API Terms: <a href="https://ai.google.dev/gemini-api/terms" target="_blank">https://ai.google.dev/gemini-api/terms</a></p>
+                
+                <h3 style="font-size: 18px; margin-top: 20px; margin-bottom: 10px;">LinkedIn:</h3>
+                <p>This extension operates on LinkedIn.com. We only read publicly visible post content that you can already see. We do not:</p>
+                <ul>
+                    <li>Access your LinkedIn account</li>
+                    <li>Post on your behalf</li>
+                    <li>Access private messages</li>
+                    <li>Modify LinkedIn's functionality beyond displaying summaries</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Permissions Explained</h2>
+                <p>The extension requires the following permissions:</p>
+                
+                <h3 style="font-size: 18px; margin-top: 20px; margin-bottom: 10px;"><code>storage</code></h3>
+                <p>Used to securely store your Gemini API key locally in your browser.</p>
+                
+                <h3 style="font-size: 18px; margin-top: 20px; margin-bottom: 10px;"><code>https://www.linkedin.com/*</code></h3>
+                <p>Required to access LinkedIn posts and inject AI summaries into the feed.</p>
+                
+                <h3 style="font-size: 18px; margin-top: 20px; margin-bottom: 10px;"><code>https://generativelanguage.googleapis.com/*</code></h3>
+                <p>Required to call Google's Gemini API for generating summaries.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Data Security</h2>
+                <ul>
+                    <li>Your API key is stored using Chrome's secure storage API</li>
+                    <li>All API calls use HTTPS encryption</li>
+                    <li>No data is transmitted to third parties except Google's Gemini API</li>
+                    <li>The extension is open source - you can review the code</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Your Rights</h2>
+                <p>You have complete control over your data:</p>
+                <ul>
+                    <li><strong>Delete your API key:</strong> Remove it from the extension popup anytime</li>
+                    <li><strong>Uninstall:</strong> Removing the extension deletes all locally stored data</li>
+                    <li><strong>Review code:</strong> The extension is open source on GitHub</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Children's Privacy</h2>
+                <p>This extension is not intended for users under 13 years of age. We do not knowingly collect data from children.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Changes to This Policy</h2>
+                <p>We may update this privacy policy from time to time. Changes will be posted on this page with an updated "Last Updated" date. Continued use of the extension after changes constitutes acceptance of the updated policy.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Open Source</h2>
+                <p>This extension is open source. You can review the complete source code on GitHub to verify our privacy practices.</p>
+                <p>GitHub Repository: <a href="https://github.com/[YOUR-USERNAME]/linkedin-bs-filter" target="_blank">https://github.com/[YOUR-USERNAME]/linkedin-bs-filter</a></p>
+            </div>
+            
+            <div class="section">
+                <h2>Contact</h2>
+                <p>If you have questions about this privacy policy or the extension, please contact:</p>
+                <p>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+                <p>GitHub Issues: <a href="https://github.com/[YOUR-USERNAME]/linkedin-bs-filter/issues" target="_blank">Report an issue</a></p>
+            </div>
+            
+            <div class="footer">
+                <p>LinkedIn BS Filter - Cut through the fluff with AI summaries</p>
+                <p>This extension is not affiliated with, endorsed by, or sponsored by LinkedIn Corporation.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
